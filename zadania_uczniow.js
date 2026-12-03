@@ -1,19 +1,16 @@
 // ============================================================================
 // STANOWISKO PRACY UCZNIA – EDYTUJ PONIŻSZE POLA W CUDZYSŁOWACH
 // ============================================================================
-// Instrukcja:
-// 1. Wpisz swoje prawdziwe Imię i Nazwisko w polu 'imieNazwisko'.
-// 2. Wymyśl własną zagadkę matematyczną i uzupełnij jej tytuł, treść, wzór oraz wynik.
-// 3. W Części 3 (po wdrożeniu na Cloudflare) zmień pole 'wdrozenieCloudflare' na:
-//    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
+// UWAGA: Szef projektu zmienił ten plik na gałęzi main!
+// Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
 const profilUcznia = {
-    imieNazwisko: "Nataniel Sre",
+    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Obliczanie delty",
-    trescZadania: "Oblicz deltę (wyróżnik) dla równania kwadratowego: 2x² + 5x - 3 = 0",
-    wzorMatematyczny: "Δ = b² - 4ac   ⇒   Δ = 5² - 4 · 2 · (-3) = 25 + 24 = 49",
-    poprawnaOdpowiedz: "49",
-    podpowiedz: "Pamiętaj o kolejności wykonywania działań i uważaj na znaki minus przy współczynniku c!",
+    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
+    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
+    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
+    poprawnaOdpowiedz: "6",
+    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
