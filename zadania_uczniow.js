@@ -6,7 +6,7 @@
 
 const profilUcznia = {
 
-    imieNazwisko: "Jan Kow",
+    imieNazwisko: "Nataniel Sre",
 
     klasa: "4 Technikum Programistyczne",
 
@@ -20,6 +20,6 @@ const profilUcznia = {
 
     podpowiedz: "Pomnóż długość prostokąta przez jego szerokość!",
 
-    wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+    wdrozenieCloudflare: "AKTYWNE - Wdrożono automatycznie przez Git Push!",
 
 };
