@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Nataniel Sre",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Obliczanie delty",
+    trescZadania: "Oblicz deltę (wyróżnik) dla równania kwadratowego: 2x² + 5x - 3 = 0",
+    wzorMatematyczny: "Δ = b² - 4ac   ⇒   Δ = 5² - 4 · 2 · (-3) = 25 + 24 = 49",
+    poprawnaOdpowiedz: "49",
+    podpowiedz: "Pamiętaj o kolejności wykonywania działań i uważaj na znaki minus przy współczynniku c!",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
