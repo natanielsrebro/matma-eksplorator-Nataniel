@@ -5,12 +5,21 @@
 // Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
 const profilUcznia = {
-    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
+
+    imieNazwisko: "Jan Kow",
+
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
-    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
-    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
-    poprawnaOdpowiedz: "6",
-    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
+
+    tytulZadania: "Obliczanie pola prostokąta",
+
+    trescZadania: "Prostokąt ma długość 12 cm i szerokość 5 cm. Oblicz jego pole w cm2.",
+
+    wzorMatematyczny: "P = a × b = 12 × 5 = 60 cm²",
+
+    poprawnaOdpowiedz: "60",
+
+    podpowiedz: "Pomnóż długość prostokąta przez jego szerokość!",
+
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
+
 };
